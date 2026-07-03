@@ -1,0 +1,4 @@
+user_session.session
+processed_codes.txt
+__pycache__/
+.env
